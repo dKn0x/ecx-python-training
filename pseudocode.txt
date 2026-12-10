@@ -1,0 +1,11 @@
+1. START
+2. DIsplay the Tip Calculator heading.
+3. INPUT the total bill amount.
+4. INPUT the tip percentage.
+5. INPUT the number of people sharing the bill.
+6. CALCULATE the tip amount by multiplying the bill by the tip percentage divided by 100
+7. CALCULATE the total bill by adding the tip to the original bill
+8. CALCULATE each person's share by dividing the total bill by the numbber of people
+9. DISPLAY the tip amount.
+10. DISPLAY the total bill.
+11. DISPLAY each person's share.
