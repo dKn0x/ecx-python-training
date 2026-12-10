@@ -14,4 +14,4 @@ each_share = total/people
 #Output
 print(f"\nTip amount: {tip:.2f}")
 print(f"Total bill (with tip): {total:.2f}")
-print(f"Each person's share: {each_sshare:.2f}")
+print(f"Each person's share: {each_share:.2f}")
